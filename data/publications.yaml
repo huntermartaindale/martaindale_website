@@ -2,8 +2,22 @@
 # AUTO-GENERATED from cv_data.yaml by scripts/sync_publications.R
 # Edit cv_data.yaml in huntermartaindale/cv, not this file.
 #
-# Total: 45 publications
+# Total: 46 publications
 
+- title: Impact of repeated VR-based law enforcement training on stress reactivity
+  authors:
+  - '*McAllister, M. J., Martaindale, M. H., Shakya, L., Gaitan, A. N., Johncox, J.
+    D., & DeArman, A. S.'
+  year: 2027
+  journal: Psychoneuroendocrinology
+  volume: '196'
+  pages: '108117'
+  doi: 10.1016/j.psyneuen.2026.108117
+  pdf: pubs/2027_mcallister_impact-of-repeated-vr-based-law-enforcement-traini.pdf
+  plain_summary: |
+    This study examined what happens to the body's stress response when people complete the same law enforcement virtual reality training more than once. Fifty participants were randomly assigned to either a VR active shooter scenario or a VR target practice scenario and completed three separate training visits, with saliva samples, heart rate, and anxiety measured at standardized timepoints each time. Both scenarios raised salivary stress markers (alpha-amylase and secretory immunoglobulin A) after each exposure, and alpha-amylase concentrations were lower at the third visit than the first in both groups, which the authors note may reflect growing familiarity with the lab and VR procedures rather than habituation to the stressor itself. Self-reported anxiety moved differently: it fell across visits in the active shooter group but rose from the second to the third visit in the target practice group. The findings show that VR-based law enforcement training reliably produces an acute stress response, while physiological and psychological measures changed differently across repeated sessions.
+  topics:
+  - policing-stress
 - title: 'The threat of drones and police preparedness: A mixed-methods study'
   authors:
   - Corradi, A., Gartner, S. S., Lynn, M., Martaindale, M. H., & Somers, L. J.
